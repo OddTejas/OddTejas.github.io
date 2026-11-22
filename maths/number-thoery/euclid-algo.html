@@ -145,6 +145,51 @@
             that <strong>GCD of two numbers is equal to GCD of the
             difference and any of the two numbers </strong>
             <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">gcd</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>30</mn><mo>,</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mrow><mi mathvariant="normal">gcd</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>25</mn><mo>,</mo><mn>5</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\gcd(30,5) = \gcd(25,5) = 5</annotation></semantics></math></p>
+
+            
+
+
+
+
+
+
+            <section class="euclid-demo" data-method="subtract" aria-labelledby="euclid-demo-title">
+              <div class="euclid-heading">
+                <div>
+                  <h3 id="euclid-demo-title">Subtracting lengths</h3>
+                  <p>Remove the shorter length. What stays the same?</p>
+                </div>
+                <span id="euclid-step">Step 0</span>
+              </div>
+              <form class="euclid-inputs" id="euclid-inputs">
+                <label>Length A
+                  <input id="length-a" type="number" min="1" max="1000" step="1" value="221" required>
+                </label>
+                <label>Length B
+                  <input id="length-b" type="number" min="1" max="1000" step="1" value="119" required>
+                </label>
+                <button type="submit">Set lengths</button>
+              </form>
+              <p id="euclid-error" role="alert" hidden></p>
+              <div class="euclid-visual">
+                <div class="rod-label"><span>Length A</span><strong id="value-a">221</strong></div>
+                <div class="rod-track"><div class="rod rod-a" id="rod-a"></div></div>
+                <div class="rod-label"><span>Length B</span><strong id="value-b">119</strong></div>
+                <div class="rod-track"><div class="rod rod-b" id="rod-b" style="width:53.85%"></div></div>
+              </div>
+              <p class="euclid-explanation" id="euclid-explanation" aria-live="polite">Subtract 119 from 221. The remaining length will be 102.</p>
+              <div class="euclid-controls">
+                <button type="button" class="euclid-next" id="euclid-next">Subtract shorter length →</button>
+                <button type="button" id="euclid-reset">Reset</button>
+              </div>
+              <div class="euclid-result" id="euclid-result" aria-live="polite"></div>
+              <div class="euclid-history">
+                <h4 id="euclid-history-title">Subtraction record</h4>
+                <ol id="euclid-history-list"></ol>
+              </div>
+              <noscript><p>Enable JavaScript to try the subtraction demo. The article works without it.</p></noscript>
+            </section>
+
             <h2 id="but-why">But why?</h2>
             <p>Can we prove that this method will work for any pair of
             positive integers?</p>
@@ -251,9 +296,48 @@
             <p>So <strong>Division</strong> is the next step of making
             this method even faster, by doing so we have reinvented the
             Euclidean algorithm.</p>
+<section class="euclid-demo" data-method="divide" aria-labelledby="division-euclid-demo-title">
+              <div class="euclid-heading">
+                <div>
+                  <h3 id="division-euclid-demo-title">Division skips the repetition</h3>
+                  <p>Remove several copies at once, then keep the remainder.</p>
+                </div>
+                <span id="division-euclid-step">Step 0</span>
+              </div>
+              <form class="euclid-inputs" id="division-euclid-inputs">
+                <label>Length A
+                  <input id="division-length-a" type="number" min="1" max="1000" step="1" value="221" required>
+                </label>
+                <label>Length B
+                  <input id="division-length-b" type="number" min="1" max="1000" step="1" value="119" required>
+                </label>
+                <button type="submit">Set lengths</button>
+              </form>
+              <p id="division-euclid-error" role="alert" hidden></p>
+              <p class="euclid-comparison" id="division-euclid-comparison"></p>
+              <button type="button" id="division-euclid-example">Try 997 and 1</button>
+              <div class="euclid-visual">
+                <div class="rod-label"><span>Length A</span><strong id="division-value-a">221</strong></div>
+                <div class="rod-track"><div class="rod rod-a" id="division-rod-a"></div></div>
+                <div class="rod-label"><span>Length B</span><strong id="division-value-b">119</strong></div>
+                <div class="rod-track"><div class="rod rod-b" id="division-rod-b" style="width:53.85%"></div></div>
+              </div>
+              <p class="euclid-explanation" id="division-euclid-explanation" aria-live="polite">221 = 1 × 119 + 102. Keep 119 and the remainder 102.</p>
+              <div class="euclid-controls">
+                <button type="button" class="euclid-next" id="division-euclid-next">Take the remainder →</button>
+                <button type="button" id="division-euclid-reset">Reset</button>
+              </div>
+              <div class="euclid-result" id="division-euclid-result" aria-live="polite"></div>
+              <div class="euclid-history">
+                <h4 id="division-euclid-history-title">Division record</h4>
+                <ol id="division-euclid-history-list"></ol>
+              </div>
+              <noscript><p>Enable JavaScript to try the division demo. The article works without it.</p></noscript>
+            </section>
         </article>
 
     </div>
 
+    <script defer src="/assets/js/euclid-demo.js"></script>
 </body>
 </html>
