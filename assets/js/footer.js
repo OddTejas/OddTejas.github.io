@@ -3,11 +3,12 @@ footer.innerHTML=
 `           <section class="footerBrand">
            <p class="footerTitle">OddHouse</p>
                 <p>Perspectives worth sharing.</p>
+                <a href="/archive/index.html" aria-label="Public Archive">Archive</a>
             </section>
 
             <section class="footerGroup">
                 <p class="footerLabel">Contact</p>
-                <a href="mailto:oddtejas.lab@gmail.com">oddtejas.lab@gmail.com</a>
+                <a href="mailto:oddtejas.lab@gmail.com" aria-label="Email">oddtejas.lab@gmail.com</a>
             </section>
 
             <section class="footerGroup">
